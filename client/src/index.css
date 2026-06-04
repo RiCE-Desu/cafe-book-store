@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --color-luxury-cream: #FDFBF7;
+  --color-luxury-gold: #C5A880;
+  --color-luxury-dark: #1E1E1E;
+  --color-luxury-gray: #F4F4F2;
+}
+
+body {
+  background-color: var(--color-luxury-cream);
+  color: var(--color-luxury-dark);
+  font-family: 'Inter', sans-serif;
+}
